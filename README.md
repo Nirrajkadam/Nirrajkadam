@@ -1,5 +1,11 @@
 # 👋 Welcome to My Developer Universe
 
+<!-- These optional cards use a third-party service and may be unavailable during rate limits or outages. -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" height="165" alt="Top Languages across public repositories" />
+</p>
+
 <div align="center">
 
 <sub>DATA ENGINEERING &nbsp; / &nbsp; BIG DATA &nbsp; / &nbsp; APPLIED AI</sub>
@@ -12,7 +18,7 @@ I build data lakehouse, machine learning, and AI projects<br>
 with a focus on analytics, anomaly detection, and risk intelligence.
 
 **Seeking opportunities as a**<br>
-Data Engineer &nbsp; Â· &nbsp; Big Data Engineer &nbsp; Â· &nbsp; AI Engineer &nbsp; Â· &nbsp; Data Scientist
+Data Engineer &nbsp; · &nbsp; Big Data Engineer &nbsp; · &nbsp; AI Engineer &nbsp; · &nbsp; Data Scientist
 
 [![Explore repositories](https://img.shields.io/badge/Explore_repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirrajkadam?tab=repositories)
 
@@ -39,44 +45,44 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 <tr>
 <td width="50%" valign="top">
 
-<h3>01 Â· Data Intelligence Lakehouse</h3>
-<p><b>Data Engineering Â· Big Data Â· Data Science</b></p>
+<h3>01 · Data Intelligence Lakehouse</h3>
+<p><b>Data Engineering · Big Data · Data Science</b></p>
 <p><b>Problem:</b> Organize betting-site data for analysis, anomaly detection, and retrieval.</p>
 <p><b>Approach:</b> A multi-agent lakehouse using medallion architecture with Spark and SQLite, Isolation Forest anomaly detection, and FAISS-based RAG querying.</p>
 <p><code>Apache Spark</code> <code>SQLite</code> <code>Isolation Forest</code> <code>FAISS</code></p>
-<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence"><b>Explore the repository â†’</b></a></p>
+<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence"><b>Explore the repository →</b></a></p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>02 Â· FIU Sentinel</h3>
-<p><b>AI Engineering Â· Financial Risk Intelligence</b></p>
+<h3>02 · FIU Sentinel</h3>
+<p><b>AI Engineering · Financial Risk Intelligence</b></p>
 <p><b>Problem:</b> Explore relationships in financial risk and anti-money-laundering investigations.</p>
 <p><b>Approach:</b> GraphRAG and multi-agent orchestration paired with interactive graph visualization to support investigation of connected information.</p>
 <p><code>GraphRAG</code> <code>Multi-agent systems</code> <code>vis.js</code></p>
-<p><a href="https://github.com/Nirrajkadam/FIU-Sentinel-"><b>Explore the repository â†’</b></a></p>
+<p><a href="https://github.com/Nirrajkadam/FIU-Sentinel-"><b>Explore the repository →</b></a></p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>03 Â· Email Tracer</h3>
-<p><b>AI Engineering Â· Unstructured Data</b></p>
+<h3>03 · Email Tracer</h3>
+<p><b>AI Engineering · Unstructured Data</b></p>
 <p><b>Problem:</b> Trace communication pathways and sensitive-topic connections across email archives.</p>
 <p><b>Approach:</b> A GraphRAG forensic audit tool that explores relationships within email data to support communication analysis.</p>
 <p><code>GraphRAG</code> <code>Email analysis</code> <code>Forensic audit</code></p>
-<p><a href="https://github.com/Nirrajkadam/email-tracer"><b>Explore the repository â†’</b></a></p>
+<p><a href="https://github.com/Nirrajkadam/email-tracer"><b>Explore the repository →</b></a></p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04 Â· SentinelX Trust AI</h3>
-<p><b>Data Engineering Â· AI Engineering</b></p>
+<h3>04 · SentinelX Trust AI</h3>
+<p><b>Data Engineering · AI Engineering</b></p>
 <p><b>Problem:</b> Bring payment acquisition, risk profiling, and trust-score intelligence into one analytical workflow.</p>
 <p><b>Approach:</b> A multi-agent AI data lakehouse project for betting-app analysis, connecting automated acquisition with risk and trust insights.</p>
 <p><code>Data lakehouse</code> <code>Multi-agent systems</code> <code>Risk profiling</code></p>
-<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-for-Betting-App-Analysis"><b>Explore the repository â†’</b></a></p>
+<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-for-Betting-App-Analysis"><b>Explore the repository →</b></a></p>
 
 </td>
 </tr>
@@ -94,11 +100,11 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 
 | Layer | Technologies & methods |
 | :--- | :--- |
-| **Data processing & storage** | Python Â· SQL Â· Apache Spark Â· SQLite Â· PostgreSQL Â· MongoDB Â· Parquet |
-| **Machine learning** | PyTorch Â· TensorFlow Â· Isolation Forest Â· Feature engineering Â· Model evaluation |
-| **Generative AI & retrieval** | LangChain Â· FAISS Â· Ollama Â· OpenAI API Â· RAG Â· GraphRAG |
-| **APIs & delivery** | FastAPI Â· Docker Â· Kubernetes Â· GitHub Actions |
-| **Cloud platforms** | AWS Â· Google Cloud Â· Azure |
+| **Data processing & storage** | Python · SQL · Apache Spark · SQLite · PostgreSQL · MongoDB · Parquet |
+| **Machine learning** | PyTorch · TensorFlow · Isolation Forest · Feature engineering · Model evaluation |
+| **Generative AI & retrieval** | LangChain · FAISS · Ollama · OpenAI API · RAG · GraphRAG |
+| **APIs & delivery** | FastAPI · Docker · Kubernetes · GitHub Actions |
+| **Cloud platforms** | AWS · Google Cloud · Azure |
 
 ## Learning & technical notes
 
@@ -123,8 +129,8 @@ I also maintain repositories covering the foundations behind my data and AI work
 
 <br>
 
-- **[Mobile POS & Billing ERP](https://github.com/Nirrajkadam/Mobile_Billing_app)** â€” A billing application for retail and manufacturing, built with FastAPI, MongoDB, and React Native (Expo).
-- **[3D Developer Portfolio](https://github.com/Nirrajkadam/Nirrajkadam)** â€” A web experience built with Vite, HTML5, and Three.js.
+- **[Mobile POS & Billing ERP](https://github.com/Nirrajkadam/Mobile_Billing_app)** — A billing application for retail and manufacturing, built with FastAPI, MongoDB, and React Native (Expo).
+- **[3D Developer Portfolio](https://github.com/Nirrajkadam/Nirrajkadam)** — A web experience built with Vite, HTML5, and Three.js.
 
 </details>
 
@@ -139,10 +145,43 @@ I also maintain repositories covering the foundations behind my data and AI work
 I'm interested in opportunities involving data pipelines, big data processing,<br>
 machine learning, and practical AI applications.
 
-[View my GitHub profile](https://github.com/Nirrajkadam) &nbsp; Â· &nbsp; [Explore my work](https://github.com/Nirrajkadam?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirrajkadam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-kadam18)
+[![X](https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NirajKadam11)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirraj.official@gmail.com)
 
-<sub>Data engineering foundations. Machine learning methods. Practical AI applications.</sub>
+[nirraj.official@gmail.com](mailto:nirraj.official@gmail.com)
 
 </div>
 
-<!-- Optional: add your verified LinkedIn URL, contact email, and resume link to the Connect section. -->
+<!-- Optional: add a public resume link to the Connect section. -->
+
+---
+
+<div align="center">
+
+<br>
+
+<sub><b>DATA &nbsp; → &nbsp; INTELLIGENCE &nbsp; → &nbsp; IMPACT</b></sub>
+
+<h3>“The best way to predict the future is to invent it.”</h3>
+<p><sub>— Alan Kay</sub></p>
+
+<p><b>Engineering better data. Building practical AI. 🚀</b></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Data_Engineering-0F172A?style=flat-square" alt="Data Engineering" />
+  <img src="https://img.shields.io/badge/Big_Data-1D4ED8?style=flat-square" alt="Big Data" />
+  <img src="https://img.shields.io/badge/AI_%26_Data_Science-6D28D9?style=flat-square" alt="AI and Data Science" />
+</p>
+
+<!-- The visitor badge loads its count from an external service; no count is hardcoded. -->
+<p>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Nirrajkadam.Nirrajkadam&amp;left_color=0F172A&amp;right_color=2563EB" alt="Profile visitor count" />
+</p>
+
+<sub><a href="https://www.linkedin.com/in/niraj-kadam18">Let's connect</a> &nbsp; · &nbsp; <a href="https://github.com/Nirrajkadam?tab=repositories">Explore the work</a></sub>
+
+<br><br>
+
+</div>
