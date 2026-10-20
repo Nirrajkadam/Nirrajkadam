@@ -58,15 +58,31 @@ I'm a passionate full-stack developer with expertise in:
 </div>
 
 ---
-
-## 📊 GitHub Statistics
+## 📊 Live System & Workflow Status
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&hide=prs,issues,contribs" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=320" height="165" alt="Top Languages" />
-  
+
+| Pipeline / Action | Status | Environment | Target |
+| :--- | :---: | :---: | :---: |
+| 🚀 **CI/CD Build Pipeline** | [![CI/CD Status](https://github.com/Nirrajkadam/Nirrajkadam/actions/workflows/main.yml/badge.svg)](https://github.com/Nirrajkadam/Nirrajkadam/actions) | `Production` | `main` |
+| 🌐 **3D Portfolio Deployment** | [![Pages Status](https://github.com/Nirrajkadam/Nirrajkadam/actions/workflows/pages/badge.svg)](https://github.com/Nirrajkadam/Nirrajkadam/actions) | `Vercel / Pages` | `Live` |
+
 </div>
 
+---
+
+## 🛠️ Core Technologies & Ecosystem
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://camo.githubusercontent.com/324b4cfa68deb1b9c0008c02e910370ae1e1b7141ce0fe77972b6ea034e7abb7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3337373641423f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://camo.githubusercontent.com/88b8bdce872268b3d0d7ec69e16716a0adf8fa0165eb6069bcb49e23bd5550ef/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176615363726970742d4637444631453f7374796c653d666f722d7468652d6261646765266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d626c61636b)
+[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/Nirrajkadam)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://camo.githubusercontent.com/3cea52079abd5c11f127cbad776d7ffef1506efe83dfa0b3838619fb07233cc3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3631444146423f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d626c61636b)
+[![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://github.com/Nirrajkadam)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://camo.githubusercontent.com/85e3ff712bb08b8e5595b34ecddfd189a51b20f61988aa467a56c5da9a107dda/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f636b65722d3234393645443f7374796c653d666f722d7468652d6261646765266c6f676f3d646f636b6572266c6f676f436f6c6f723d7768697465)
+
+</div>
 ---
 
 ## 🎯 Featured Projects
