@@ -62,9 +62,9 @@ I'm a passionate full-stack developer with expertise in:
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nirrajkadam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&hide=prs,issues,contribs" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=320" height="165" alt="Top Languages" />
+  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
