@@ -1,11 +1,5 @@
 # 👋 Welcome to My Developer Universe
 
-<!-- These optional cards use a third-party service and may be unavailable during rate limits or outages. -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" height="165" alt="Top Languages across public repositories" />
-</p>
-
 <div align="center">
 
 <sub>DATA ENGINEERING &nbsp; / &nbsp; BIG DATA &nbsp; / &nbsp; APPLIED AI</sub>
@@ -20,9 +14,11 @@ with a focus on analytics, anomaly detection, and risk intelligence.
 **Seeking opportunities as a**<br>
 Data Engineer &nbsp; · &nbsp; Big Data Engineer &nbsp; · &nbsp; AI Engineer &nbsp; · &nbsp; Data Scientist
 
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-kadam18)
+[![Email me](https://img.shields.io/badge/Email_me-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirraj.official@gmail.com)
 [![Explore repositories](https://img.shields.io/badge/Explore_repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirrajkadam?tab=repositories)
 
-[Selected projects](#selected-projects) &nbsp; / &nbsp; [Technical stack](#technical-stack) &nbsp; / &nbsp; [Connect](#connect)
+[Selected projects](#selected-projects) &nbsp; / &nbsp; [Technical stack](#technical-stack) &nbsp; / &nbsp; [GitHub activity](#github-activity) &nbsp; / &nbsp; [Connect](#connect)
 
 </div>
 
@@ -105,6 +101,14 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 | **Generative AI & retrieval** | LangChain · FAISS · Ollama · OpenAI API · RAG · GraphRAG |
 | **APIs & delivery** | FastAPI · Docker · Kubernetes · GitHub Actions |
 | **Cloud platforms** | AWS · Google Cloud · Azure |
+
+## GitHub activity
+
+<!-- These optional cards use a third-party service and may be unavailable during rate limits or outages. -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" height="165" alt="Top Languages across public repositories" />
+</p>
 
 ## Learning & technical notes
 
