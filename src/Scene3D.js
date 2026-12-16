@@ -7,6 +7,10 @@ export class Scene3D {
     this.camera = null;
     this.renderer = null;
     this.lights = [];
+    this.snowParticles = null;
+    this.snowSpeeds = [];
+    this.snowDrifts = [];
+    this.starField = null;
     this.isDarkMode = true;
     this.setupScene();
   }
@@ -42,6 +46,9 @@ export class Scene3D {
 
     // Environment map (optional but nice)
     this.addEnvironment();
+
+    // Full-screen night sky stars & falling snow
+    this.addSnowAndStars();
   }
 
   setupLighting() {
@@ -74,17 +81,16 @@ export class Scene3D {
   }
 
   addEnvironment() {
-    // Create a simple sky using a gradient
+    // Deep winter night sky gradient
     const canvas = document.createElement('canvas');
     canvas.width = 512;
     canvas.height = 512;
     const ctx = canvas.getContext('2d');
 
-    // Gradient background
     const gradient = ctx.createLinearGradient(0, 0, 0, 512);
-    gradient.addColorStop(0, '#0a0e27');
-    gradient.addColorStop(0.5, '#1a1f3a');
-    gradient.addColorStop(1, '#0f1a2e');
+    gradient.addColorStop(0, '#010409');
+    gradient.addColorStop(0.55, '#081022');
+    gradient.addColorStop(1, '#0d1117');
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, 512, 512);
 
@@ -92,11 +98,91 @@ export class Scene3D {
     this.scene.background = texture;
   }
 
+  createSnowflakeTexture() {
+    const canvas = document.createElement('canvas');
+    canvas.width = 64;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    const grad = ctx.createRadialGradient(32, 32, 2, 32, 32, 30);
+    grad.addColorStop(0, 'rgba(255, 255, 255, 1)');
+    grad.addColorStop(0.45, 'rgba(226, 232, 240, 0.75)');
+    grad.addColorStop(1, 'rgba(226, 232, 240, 0)');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(canvas);
+  }
+
+  addSnowAndStars() {
+    // Distant starry night sky
+    const starCount = 450;
+    const starPositions = new Float32Array(starCount * 3);
+    for (let i = 0; i < starCount; i++) {
+      starPositions[i * 3] = (Math.random() - 0.5) * 40;
+      starPositions[i * 3 + 1] = (Math.random() - 0.1) * 22;
+      starPositions[i * 3 + 2] = -6 - Math.random() * 24;
+    }
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPositions, 3));
+    const starMat = new THREE.PointsMaterial({
+      color: 0xcbd5e1,
+      size: 0.06,
+      transparent: true,
+      opacity: 0.75,
+    });
+    this.starField = new THREE.Points(starGeo, starMat);
+    this.scene.add(this.starField);
+
+    // 3D falling snow particles across full viewport
+    const snowCount = 900;
+    const snowPositions = new Float32Array(snowCount * 3);
+    this.snowSpeeds = [];
+    this.snowDrifts = [];
+    for (let i = 0; i < snowCount; i++) {
+      snowPositions[i * 3] = (Math.random() - 0.5) * 18;
+      snowPositions[i * 3 + 1] = (Math.random() - 0.5) * 14;
+      snowPositions[i * 3 + 2] = (Math.random() - 0.5) * 14;
+      this.snowSpeeds.push(0.012 + Math.random() * 0.024);
+      this.snowDrifts.push(Math.random() * Math.PI * 2);
+    }
+    const snowGeo = new THREE.BufferGeometry();
+    snowGeo.setAttribute('position', new THREE.BufferAttribute(snowPositions, 3));
+    const snowMat = new THREE.PointsMaterial({
+      map: this.createSnowflakeTexture(),
+      color: 0xf1f5f9,
+      size: 0.11,
+      transparent: true,
+      opacity: 0.85,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    this.snowParticles = new THREE.Points(snowGeo, snowMat);
+    this.scene.add(this.snowParticles);
+  }
+
+  updateSnow(time = 0) {
+    if (!this.snowParticles) return;
+    const pos = this.snowParticles.geometry.attributes.position.array;
+    const count = this.snowSpeeds.length;
+    for (let i = 0; i < count; i++) {
+      const idx = i * 3;
+      pos[idx + 1] -= this.snowSpeeds[i];
+      pos[idx] += Math.sin(time * 0.001 + this.snowDrifts[i]) * 0.004;
+      if (pos[idx + 1] < -7) {
+        pos[idx + 1] = 7;
+        pos[idx] = (Math.random() - 0.5) * 18;
+      }
+    }
+    this.snowParticles.geometry.attributes.position.needsUpdate = true;
+    if (this.starField) {
+      this.starField.rotation.y = time * 0.00003;
+    }
+  }
+
   updateBackground() {
     if (this.isDarkMode) {
-      this.scene.fog = new THREE.Fog(0x0a0e27, 100, 1000);
+      this.scene.fog = new THREE.Fog(0x010409, 12, 60);
       if (this.renderer) {
-        this.renderer.setClearColor(0x0a0e27, 1);
+        this.renderer.setClearColor(0x010409, 1);
       }
     } else {
       this.scene.fog = new THREE.Fog(0xf5f5f5, 100, 1000);

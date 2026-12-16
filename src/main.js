@@ -73,9 +73,10 @@ class Application {
     });
   }
 
-  animate() {
-    requestAnimationFrame(() => this.animate());
+  animate(time = 0) {
+    requestAnimationFrame((t) => this.animate(t));
     this.avatar.animate();
+    this.scene3D.updateSnow(time);
     this.scene3D.render();
   }
 }
