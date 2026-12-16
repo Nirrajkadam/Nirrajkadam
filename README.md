@@ -1,3 +1,5 @@
+![Winter Snow Banner](assets/snow-banner.svg)
+
 # 👋 Welcome to My Developer Universe
 
 <div align="center">
