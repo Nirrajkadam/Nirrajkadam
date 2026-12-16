@@ -108,7 +108,7 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 
 <!-- These optional cards use a third-party service and may be unavailable during rate limits or outages. -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" height="165" alt="Top Languages across public repositories" />
 </p>
 
