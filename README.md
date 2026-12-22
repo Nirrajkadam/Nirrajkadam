@@ -58,7 +58,7 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 <p><b>Problem:</b> Explore relationships in financial risk and anti-money-laundering investigations.</p>
 <p><b>Approach:</b> GraphRAG and multi-agent orchestration paired with interactive graph visualization to support investigation of connected information.</p>
 <p><code>GraphRAG</code> <code>Multi-agent systems</code> <code>vis.js</code></p>
-<p><a href="https://github.com/Nirrajkadam/FIU-Sentinel-"><b>Explore the repository →</b></a></p>
+<p><a href="https://github.com/Nirrajkadam/FIU-Sentinel"><b>Explore the repository →</b></a></p>
 
 </td>
 </tr>
@@ -125,7 +125,6 @@ I also maintain repositories covering the foundations behind my data and AI work
 | :--- | :--- |
 | [CDAC Big Data & Cloud Architecture](https://github.com/Nirrajkadam/Cdac-BDA) | Big data analytics, Hadoop/Spark commands, and cloud setup. |
 | [Practical Machine Learning](https://github.com/Nirrajkadam/Practical-Machine-Learning-Masterclass) | ML workflows, feature engineering, and evaluation. |
-| [Practical Deep Learning & MLOps](https://github.com/Nirrajkadam/Practical-Deep-Learning-and-MLOps-Masterclass) | ML pipelines, model tracking, and cloud deployment. |
 | [Generative AI, LLM & RAG](https://github.com/Nirrajkadam/Generative-AI-LLM-RAG-AgenticAI-Masterclass) | RAG systems, prompt engineering, and agent frameworks. |
 
 </details>
@@ -135,7 +134,6 @@ I also maintain repositories covering the foundations behind my data and AI work
 
 <br>
 
-- **[Mobile POS & Billing ERP](https://github.com/Nirrajkadam/Mobile_Billing_app)** — A billing application for retail and manufacturing, built with FastAPI, MongoDB, and React Native (Expo).
 - **[3D Developer Portfolio](https://github.com/Nirrajkadam/Nirrajkadam)** — A web experience built with Vite, HTML5, and Three.js.
 
 </details>
