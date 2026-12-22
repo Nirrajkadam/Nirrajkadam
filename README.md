@@ -1,191 +1,41 @@
-![Winter Snow Banner](assets/snow-banner.svg)
+# Niraj Kadam
 
-# 👋 Welcome to My Developer Universe
+**Open to Associate Data Engineer roles** · Python · SQL · PySpark · Kafka
 
-<div align="center">
+I build pipelines that turn raw events into tables for reporting. My projects cover batch and streaming ingestion, duplicate records, uneven Spark workloads and data quality checks.
 
-<sub>DATA ENGINEERING &nbsp; / &nbsp; BIG DATA &nbsp; / &nbsp; APPLIED AI</sub>
+[LinkedIn](https://www.linkedin.com/in/niraj-kadam18) · [Email](mailto:nirraj.official@gmail.com) · [X](https://x.com/NirajKadam11) · [All repositories](https://github.com/Nirrajkadam?tab=repositories)
 
-# @Nirrajkadam
+## Featured project · [Ecommerce Data Lakehouse](https://github.com/Nirrajkadam/ecommerce-data-lakehouse)
 
-### From raw data to useful intelligence.
+The pipeline reads JSON files in batch mode or Kafka events in streaming mode. It stores raw data in Delta Lake, filters invalid orders and keeps the latest record for each order ID. The batch pipeline builds daily merchant revenue, customer summaries and product performance tables.
 
-I build data lakehouse, machine learning, and AI projects<br>
-with a focus on analytics, anomaly detection, and risk intelligence.
+**What if the merchant ID is missing?** A regression test uses two orders with missing merchant IDs. The aggregation groups by merchant ID and date as separate columns. The test checks that ₹100 on January 15 and ₹200 on January 16 stay on their respective dates.
 
-**Seeking opportunities as a**<br>
-Data Engineer &nbsp; · &nbsp; Big Data Engineer &nbsp; · &nbsp; AI Engineer &nbsp; · &nbsp; Data Scientist
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-kadam18)
-[![Email me](https://img.shields.io/badge/Email_me-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirraj.official@gmail.com)
-[![Explore repositories](https://img.shields.io/badge/Explore_repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirrajkadam?tab=repositories)
-
-[Selected projects](#selected-projects) &nbsp; / &nbsp; [Technical stack](#technical-stack) &nbsp; / &nbsp; [GitHub activity](#github-activity) &nbsp; / &nbsp; [Connect](#connect)
-
-</div>
-
----
-
-## Engineering focus
-
-My projects connect **data processing, machine learning, and retrieval-based AI**. I work with Python, SQL, and Apache Spark, and explore how lakehouse architecture, anomaly detection, GraphRAG, and multi-agent systems can make complex data easier to investigate and use.
-
-| Area | Focus |
-| :--- | :--- |
-| **Data Engineering** | ETL pipelines, SQL, analytical storage, and medallion architecture. |
-| **Big Data Engineering** | Apache Spark processing and Hadoop/Spark learning projects. |
-| **AI Engineering** | LLM applications, RAG, GraphRAG, vector retrieval, and multi-agent orchestration. |
-| **Data Science** | Anomaly detection, feature engineering, and model evaluation. |
+[Order cleaning](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/blob/main/src/layers/silver_layer.py#L59) · [Daily aggregation](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/blob/main/src/layers/gold_layer.py#L48) · [Regression test](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/blob/main/tests/test_layers.py#L87) · [CI runs](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/actions/workflows/ci.yml)
 
 ## Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What the code does | Code |
+| --- | --- | --- |
+| [01 · Data Intelligence Lakehouse](https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence) | Validates payment records, removes duplicate reference numbers and writes channel and platform summaries to `Apache Iceberg` with PySpark. | [Spark ETL](https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence/blob/main/data_pipelines/spark/spark_etl.py#L115) |
+| [02 · FIU-Sentinel](https://github.com/Nirrajkadam/FIU-Sentinel) | Stores transactions in SQLite and combines graph paths, note matches and account timelines in an investigation report. | [Evidence retrieval](https://github.com/Nirrajkadam/FIU-Sentinel/blob/main/retrieval/hybrid_retriever.py#L16) |
+| [03 · 11 Days of PostgreSQL](https://github.com/Nirrajkadam/11_Days_11_SQL_Problems) | Uses window functions, views and indexes to explore monthly revenue, customer rankings and query plans. | [SQL case study](https://github.com/Nirrajkadam/11_Days_11_SQL_Problems/blob/main/Day11_SQL_Portfolio_Project/queries.sql#L92) |
+| [04 · HR Data Analysis](https://github.com/Nirrajkadam/Data-Visualization---Analysis-and-Reporting) | Reads an Excel workbook with pandas, calculates hiring trends and salary summaries, and exports dashboard data to JSON. | [Processing script](https://github.com/Nirrajkadam/Data-Visualization---Analysis-and-Reporting/blob/main/Hr-data-analysis/process_data.py#L12) |
 
-<h3>01 · Data Intelligence Lakehouse</h3>
-<p><b>Data Engineering · Big Data · Data Science</b></p>
-<p><b>Problem:</b> Organize betting-site data for analysis, anomaly detection, and retrieval.</p>
-<p><b>Approach:</b> A multi-agent lakehouse using medallion architecture with PySpark and Apache Iceberg, Isolation Forest anomaly detection, and FAISS-based RAG querying.</p>
-<p><code>Apache Spark</code> <code>Apache Iceberg</code> <code>Isolation Forest</code> <code>FAISS</code></p>
-<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence"><b>Explore the repository →</b></a></p>
+## Engineering notes
 
-</td>
-<td width="50%" valign="top">
-
-<h3>02 · FIU Sentinel</h3>
-<p><b>AI Engineering · Financial Risk Intelligence</b></p>
-<p><b>Problem:</b> Explore relationships in financial risk and anti-money-laundering investigations.</p>
-<p><b>Approach:</b> GraphRAG and multi-agent orchestration paired with interactive graph visualization to support investigation of connected information.</p>
-<p><code>GraphRAG</code> <code>Multi-agent systems</code> <code>vis.js</code></p>
-<p><a href="https://github.com/Nirrajkadam/FIU-Sentinel"><b>Explore the repository →</b></a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 · Email Tracer</h3>
-<p><b>AI Engineering · Unstructured Data</b></p>
-<p><b>Problem:</b> Trace communication pathways and sensitive-topic connections across email archives.</p>
-<p><b>Approach:</b> A GraphRAG forensic audit tool that explores relationships within email data to support communication analysis.</p>
-<p><code>GraphRAG</code> <code>Email analysis</code> <code>Forensic audit</code></p>
-<p><a href="https://github.com/Nirrajkadam/email-tracer"><b>Explore the repository →</b></a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 · SentinelX Trust AI</h3>
-<p><b>Data Engineering · AI Engineering</b></p>
-<p><b>Problem:</b> Bring payment acquisition, risk profiling, and trust-score intelligence into one analytical workflow.</p>
-<p><b>Approach:</b> A multi-agent AI data lakehouse project for betting-app analysis, connecting automated acquisition with risk and trust insights.</p>
-<p><code>Data lakehouse</code> <code>Multi-agent systems</code> <code>Risk profiling</code></p>
-<p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-for-Betting-App-Analysis"><b>Explore the repository →</b></a></p>
-
-</td>
-</tr>
-</table>
-
-## Technical stack
-
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-0F172A?style=flat-square&amp;logo=python&amp;logoColor=38BDF8">
-<img alt="SQL" src="https://img.shields.io/badge/SQL-0F172A?style=flat-square">
-<img alt="Apache Spark" src="https://img.shields.io/badge/Apache_Spark-0F172A?style=flat-square&amp;logo=apachespark&amp;logoColor=F97316">
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&amp;logo=pytorch&amp;logoColor=F97316">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&amp;logo=docker&amp;logoColor=38BDF8">
-</p>
-
-| Layer | Technologies & methods |
-| :--- | :--- |
-| **Data processing & storage** | Python · SQL · Apache Spark · SQLite · PostgreSQL · MongoDB · Parquet |
-| **Machine learning** | PyTorch · TensorFlow · Isolation Forest · Feature engineering · Model evaluation |
-| **Generative AI & retrieval** | LangChain · FAISS · Ollama · OpenAI API · RAG · GraphRAG |
-| **APIs & delivery** | FastAPI · Docker · Kubernetes · GitHub Actions |
-| **Cloud platforms** | AWS · Google Cloud · Azure |
-
-## GitHub activity
-
-<!-- These optional cards use a third-party service and may be unavailable during rate limits or outages. -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nirrajkadam&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;cache_seconds=43200&amp;hide=prs,issues,contribs" height="165" alt="GitHub Stats for Nirrajkadam" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirrajkadam&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" height="165" alt="Top Languages across public repositories" />
-</p>
-
-## Learning & technical notes
-
-I also maintain repositories covering the foundations behind my data and AI work.
+- **Spark data skew.** The ecommerce pipeline [splits orders for a busy merchant across partitions](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/blob/main/src/optimizations/skew_handler.py#L301) by hashing each order ID, then combines the partial totals. [Tests](https://github.com/Nirrajkadam/ecommerce-data-lakehouse/blob/main/tests/test_skew_handler.py) compare the result with a regular aggregation.
+- **PostgreSQL updates.** The [earlier payment pipeline](https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-for-Betting-App-Analysis/blob/main/backend/app/services/etl/spark_etl.py#L262) uses `ON CONFLICT (row_hash) DO UPDATE` to update a matching payment record when a batch runs again.
+- **Study references.** I keep [Spark, Kafka and Hadoop notes](https://github.com/Nirrajkadam/BIGDATA-command) and [SQL exercises](https://github.com/Nirrajkadam/SQL/tree/main/queries) alongside my projects.
 
 <details>
-<summary><b>Explore learning repositories</b></summary>
+<summary>More work and learning resources</summary>
 
-<br>
-
-| Repository | Topics |
-| :--- | :--- |
-| [CDAC Big Data & Cloud Architecture](https://github.com/Nirrajkadam/Cdac-BDA) | Big data analytics, Hadoop/Spark commands, and cloud setup. |
-| [Practical Machine Learning](https://github.com/Nirrajkadam/Practical-Machine-Learning-Masterclass) | ML workflows, feature engineering, and evaluation. |
-| [Generative AI, LLM & RAG](https://github.com/Nirrajkadam/Generative-AI-LLM-RAG-AgenticAI-Masterclass) | RAG systems, prompt engineering, and agent frameworks. |
+- [Email Tracer](https://github.com/Nirrajkadam/email-tracer) · Email relationship graphs
+- [CDAC Big Data Analytics](https://github.com/Nirrajkadam/Cdac-BDA) · Course materials
+- [Practical Machine Learning](https://github.com/Nirrajkadam/Practical-Machine-Learning-Masterclass) · Machine learning notes
+- [Generative AI and RAG](https://github.com/Nirrajkadam/Generative-AI-LLM-RAG-AgenticAI-Masterclass) · Retrieval and language model notes
+- [3D portfolio source](https://github.com/Nirrajkadam/Nirrajkadam) · Three.js and Vite
 
 </details>
-
-<details>
-<summary><b>Additional application projects</b></summary>
-
-<br>
-
-- **[3D Developer Portfolio](https://github.com/Nirrajkadam/Nirrajkadam)** — A web experience built with Vite, HTML5, and Three.js.
-
-</details>
-
----
-
-<div align="center">
-
-## Connect
-
-**Hiring for data or AI roles? Let's connect.**
-
-I'm interested in opportunities involving data pipelines, big data processing,<br>
-machine learning, and practical AI applications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nirrajkadam)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-kadam18)
-[![X](https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NirajKadam11)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirraj.official@gmail.com)
-
-[nirraj.official@gmail.com](mailto:nirraj.official@gmail.com)
-
-</div>
-
-<!-- Optional: add a public resume link to the Connect section. -->
-
----
-
-<div align="center">
-
-<br>
-
-<sub><b>DATA &nbsp; → &nbsp; INTELLIGENCE &nbsp; → &nbsp; IMPACT</b></sub>
-
-<h3>“The best way to predict the future is to invent it.”</h3>
-<p><sub>— Alan Kay</sub></p>
-
-<p><b>Engineering better data. Building practical AI. 🚀</b></p>
-
-<p>
-  <img src="https://img.shields.io/badge/Data_Engineering-0F172A?style=flat-square" alt="Data Engineering" />
-  <img src="https://img.shields.io/badge/Big_Data-1D4ED8?style=flat-square" alt="Big Data" />
-  <img src="https://img.shields.io/badge/AI_%26_Data_Science-6D28D9?style=flat-square" alt="AI and Data Science" />
-</p>
-
-<!-- The visitor badge loads its count from an external service; no count is hardcoded. -->
-<p>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Nirrajkadam.Nirrajkadam&amp;left_color=0F172A&amp;right_color=2563EB" alt="Profile visitor count" />
-</p>
-
-<sub><a href="https://www.linkedin.com/in/niraj-kadam18">Let's connect</a> &nbsp; · &nbsp; <a href="https://github.com/Nirrajkadam?tab=repositories">Explore the work</a></sub>
-
-<br><br>
-
-</div>
