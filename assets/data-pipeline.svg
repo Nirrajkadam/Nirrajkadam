@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Niraj Kadam · Data Engineering</title>
+  <desc id="desc">JSON files and Kafka events feed PySpark jobs that write to Delta Lake.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".45">
+      <stop stop-color="#0a1429"/><stop offset=".65" stop-color="#102541"/><stop offset="1" stop-color="#103440"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#8ecad5" opacity=".19"/>
+    </pattern>
+    <linearGradient id="line">
+      <stop stop-color="#84bcff"/><stop offset="1" stop-color="#5ae7ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="270" rx="22" fill="url(#sky)"/>
+  <rect x="518" width="682" height="270" rx="22" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M56 55h36" stroke="#65ebcf" stroke-width="5" stroke-linecap="round"/>
+    <text x="110" y="62" font-size="20" font-weight="bold" letter-spacing="4" fill="#74f0d8">DATA ENGINEERING</text>
+    <text x="49" y="153" font-size="78" font-weight="bold" letter-spacing="-3" fill="#f4f9ff">Niraj Kadam</text>
+    <text x="55" y="212" font-size="27" fill="#c3d4ed">Python · SQL · PySpark · Kafka</text>
+    <g stroke="url(#line)" fill="none" stroke-width="3">
+      <path d="M689 78H722Q747 78 747 103V110Q747 135 772 135H810"/>
+      <path d="M689 192H722Q747 192 747 167V160Q747 135 772 135H810"/>
+    </g>
+    <path d="M948 135H1022" stroke="#60ddcd" stroke-width="3"/>
+    <path d="m800 128 9 7-9 7m212-14 9 7-9 7" fill="none" stroke="#75e4da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#122e50" stroke="#70acff" stroke-width="2">
+      <rect x="552" y="48" width="137" height="60" rx="12"/>
+      <rect x="552" y="162" width="137" height="60" rx="12"/>
+    </g>
+    <rect x="812" y="98" width="136" height="74" rx="14" fill="#ffdb93"/>
+    <g stroke="#60dfc7" stroke-width="2" fill="#10484d">
+      <path d="M1025 105v60c0 22 136 22 136 0v-60"/>
+      <ellipse cx="1093" cy="105" rx="68" ry="15" fill="#166064"/>
+    </g>
+    <g text-anchor="middle" font-size="23" font-weight="bold" fill="#e3efff">
+      <text x="620" y="86">JSON</text><text x="620" y="200">Kafka</text>
+      <text x="880" y="143" fill="#172840">PySpark</text>
+      <text x="1093" y="154" fill="#bffbef">Delta Lake</text>
+    </g>
+  </g>
+</svg>
