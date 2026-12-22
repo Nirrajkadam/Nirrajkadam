@@ -47,7 +47,7 @@ My projects connect **data processing, machine learning, and retrieval-based AI*
 <p><b>Data Engineering · Big Data · Data Science</b></p>
 <p><b>Problem:</b> Organize betting-site data for analysis, anomaly detection, and retrieval.</p>
 <p><b>Approach:</b> A multi-agent lakehouse using medallion architecture with PySpark and Apache Iceberg, Isolation Forest anomaly detection, and FAISS-based RAG querying.</p>
-<p><code>Apache Spark</code> <code>SQLite</code> <code>Isolation Forest</code> <code>FAISS</code></p>
+<p><code>Apache Spark</code> <code>Apache Iceberg</code> <code>Isolation Forest</code> <code>FAISS</code></p>
 <p><a href="https://github.com/Nirrajkadam/Multi-Agent-AI-Data-Lakehouse-Platform-Betting-Site-Data-Intelligence"><b>Explore the repository →</b></a></p>
 
 </td>
